@@ -1,28 +1,28 @@
-# DeskStats – instalador para Linux
+# DeskStats
 
-Ferramenta que mostra status do computador (CPU, GPU, RAM e temperaturas do PC), em widget no android.
+Shows your computer's status (CPU, GPU, RAM and temperatures) in an Android widget. This repository has the installer for Linux.
 
-## Telemóvel
+## Phone
 
-Descarrega e instala o [DeskStats.apk](https://github.com/Ribeiro-MD/DeskStats-Instalador/releases/latest/download/DeskStats.apk)
+Download and install [DeskStats.apk](https://github.com/Ribeiro-MD/DeskStats/releases/latest/download/DeskStats.apk).
 
+## Install on the PC (Linux)
 
-## Instalar no PC (Linux)
-
-Precisa só de Python 3 (já vem na maioria das distros).
-
-```
-curl -fsSL https://raw.githubusercontent.com/Ribeiro-MD/DeskStats-Instalador/main/install.sh | sh
-```
-
-Arranca sozinho sempre que entras no PC (mostra o IP a usar no telemóvel.)
-Na app basta deixar o campo "IP" vazio e carregar em **Ligar**, que ela procura o PC, se houver vários PCs na rede, aí sim deverá usar o IP.
-
-O PC e o telemóvel têm de estar na mesma rede Wi-Fi.
-Se houver firewall (ufw ou firewalld) o instalador abre a porta 8085.
-
-## Desinstalar
+You only need Python 3, which most distros already include.
 
 ```
-curl -fsSL https://raw.githubusercontent.com/Ribeiro-MD/DeskStats-Instalador/main/install.sh | sh -s remover
+curl -fsSL https://raw.githubusercontent.com/Ribeiro-MD/DeskStats/main/install.sh | sh
+```
+
+It starts on its own every time you log in to the PC. The installer shows the IP to use on the phone.
+
+In the app, leave the "IP" field empty and tap **Ligar** (Connect): it finds the PC by itself. You only need to type the IP if there are several PCs on the network.
+
+The PC and the phone must be on the same Wi-Fi network.
+If you use a firewall (ufw or firewalld), the installer opens port 8085.
+
+## Uninstall
+
+```
+curl -fsSL https://raw.githubusercontent.com/Ribeiro-MD/DeskStats/main/install.sh | sh -s remover
 ```
