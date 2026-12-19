@@ -4,7 +4,7 @@
 #   sh install.sh remover   desinstalar
 set -e
 
-REPO=https://raw.githubusercontent.com/Ribeiro-MD/DeskStats-Instalador/main
+REPO=https://raw.githubusercontent.com/Ribeiro-MD/DeskStats/main
 DIR="$HOME/.local/share/deskstats"
 UNIT="$HOME/.config/systemd/user/deskstats.service"
 AUTOSTART="$HOME/.config/autostart/deskstats.desktop"
